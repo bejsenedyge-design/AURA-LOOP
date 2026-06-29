@@ -33,3 +33,5 @@ Beisen Edige (Captain / Designer) — 3D modeling and UI/UX interface design.
 Kairat Alinur (Coder / AI Engineer) — IoT integration and AI algorithm development in Python.
 
 Erdaulet Kunanov (Researcher / Analyst) — Financial modeling, environmental analysis, and business strategy.
+
+You can see the result from this link : https://bejsenedyge-design.github.io/AURA-LOOP/
